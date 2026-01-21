@@ -91,6 +91,37 @@ export default function SobreMi() {
           </div>
         </div>
 
+        <div className="card-gothic p-8 mb-8 animate-fade-in animation-delay-500">
+          <h3 className="text-2xl font-bold text-gothic-text mb-6">Trabajos como Script/Continuista</h3>
+          <div className="space-y-6">
+            <div className="border-l-2 border-gothic-accent pl-6">
+              <h4 className="text-xl font-semibold text-gothic-text mb-2">Antes del Silencio</h4>
+              <p className="text-gothic-textMuted mb-2">Cortometraje · Proyecto 48</p>
+              <p className="text-sm text-gothic-textMuted mb-3">Script/Continuista · Diciembre 2023</p>
+              <a 
+                href="https://youtu.be/9VDZm9zJfd4?si=8f35u-6O-q1S1Epd" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gothic-accent hover:text-gothic-text transition-colors text-sm"
+              >
+                ▶ Ver en YouTube
+              </a>
+            </div>
+
+            <div className="border-l-2 border-gothic-accent pl-6">
+              <h4 className="text-xl font-semibold text-gothic-text mb-2">Buena Señal</h4>
+              <p className="text-gothic-textMuted mb-2">Cortometraje · SmartFilms</p>
+              <p className="text-sm text-gothic-textMuted">Script/Continuista · Julio 2024</p>
+            </div>
+
+            <div className="border-l-2 border-gothic-accent pl-6">
+              <h4 className="text-xl font-semibold text-gothic-text mb-2">El Color de las Sombras</h4>
+              <p className="text-gothic-textMuted mb-2">Teaser · Bogoshorts (Convocatoria In Vitro)</p>
+              <p className="text-sm text-gothic-textMuted">Script/Continuista · Julio 2024</p>
+            </div>
+          </div>
+        </div>
+
         <div className="card-gothic p-8 mb-8 animate-fade-in animation-delay-600">
           <h3 className="text-2xl font-bold text-gothic-text mb-6">Información de Contacto</h3>
           <div className="space-y-4">
